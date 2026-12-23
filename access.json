@@ -2,6 +2,7 @@
   "allOn": true,
   "message": "The GeoSort test has ended. Thank you for trying it! GeoSort is now on the Google Play Store.",
   "codes": {
-    "GS-TEST": "2027-12-31"
+    "GS-TEST": "2027-12-31",
+    "GS-4070": "2027-06-30"
   }
 }
